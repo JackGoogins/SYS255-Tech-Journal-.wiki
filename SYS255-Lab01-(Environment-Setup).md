@@ -1,7 +1,7 @@
 ### Lab 1: Environment Setup Lab (Date: 8/31/21)
 
-<pre>
 ### Setting up a firewall (fw01):
+<pre>
      *Ensure you have "cabled" your adapters (NA1: WAN, NA2: LAN)
 1- Assign Interfaces
      - Double check MAC addresses 
