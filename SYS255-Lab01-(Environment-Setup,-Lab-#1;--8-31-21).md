@@ -32,12 +32,22 @@
 
 ### Setting Up Workstation (Windows 10):
 <pre>
-
-
+1- Renaming a workstation
+     - Open File Explorer
+     - Right-click on “This PC”
+     - Click “Properties”
+     - Click on “Change Settings”
+     - Click “Change” next to “To rename this computer…”
+     - Type: wks01-yourfirstname
+     - Check “firstname” to your real first name
+          *Check to see name displayed on CMD prompt (type cmd in search bar at bottom of screen)
+2- 
+    - 
 </pre>
 
 ### Notes
 <pre>
+    - Always use PowerShell unless told otherwise by instructor
 </pre>
 
 ### Terms:
