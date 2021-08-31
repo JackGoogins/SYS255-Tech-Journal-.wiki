@@ -1,0 +1,38 @@
+### Lab 1: Environment Setup Lab 
+<pre>
+### Setting up a firewall (fw01)
+     *Ensure you have "cabled" your adapters (NA1: WAN, NA2: LAN)
+1- Assign Interfaces
+     - Double check MAC addresses 
+     - Do not configure VLANs now
+     - The WAN interface name should be changed to em0
+     - LAN interface name should be changed to em1
+     - If prompted for an optional interface, just select <ENTER>
+2a- Setting IP address (For WAN)
+     -  Select 2 to Set interface IP Address
+     - Select 1 again to pick the WAN interface
+     - Do not use DHCP for the WAN IPv4 address
+     - Ensure you are using a 24 bit subnet mask
+     - upstream gateway is 10.0.17.2
+         * Use the gateway as your IPv4 name server as well
+     - Do not use IPv6 (respond no when asked about DHCP)
+     - Press <ENTER> to bypass IPv6 configuration
+     - HTTP for the GUI, respond no (we want to use secure https)
+2b - Setting IP address (For LAN)
+     - Select 2 again to configure the other Interface's IP Address
+     - Select 2 to pick the LAN interface
+     - We are not using DHCP
+     - Your LAN IP Address is 10.0.5.2 (same for every student)
+     - Ensure are using a 24 bit subnet mask
+     - No upstream LAN gateway (you are the gateway for the LAN).  
+     - Press <ENTER> (No DHCP)
+     - Press <ENTER> to bypass IPv6 configuration
+     - Do not enable a LAN DHCP Server
+     - Do not revert to HTTP
+</pre>
+
+### Setting Up Workstation (Windows 10)
+<pre>
+
+
+</pre>
