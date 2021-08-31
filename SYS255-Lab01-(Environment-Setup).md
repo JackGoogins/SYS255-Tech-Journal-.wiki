@@ -1,6 +1,7 @@
-### Lab 1: Environment Setup Lab 
+### Lab 1: Environment Setup Lab (Date: 8/31/21)
+
 <pre>
-### Setting up a firewall (fw01)
+### Setting up a firewall (fw01):
      *Ensure you have "cabled" your adapters (NA1: WAN, NA2: LAN)
 1- Assign Interfaces
      - Double check MAC addresses 
@@ -8,7 +9,7 @@
      - The WAN interface name should be changed to em0
      - LAN interface name should be changed to em1
      - If prompted for an optional interface, just select <ENTER>
-2a- Setting IP address (For WAN)
+2a- Setting IP address (For WAN):
      -  Select 2 to Set interface IP Address
      - Select 1 again to pick the WAN interface
      - Do not use DHCP for the WAN IPv4 address
@@ -18,7 +19,7 @@
      - Do not use IPv6 (respond no when asked about DHCP)
      - Press <ENTER> to bypass IPv6 configuration
      - HTTP for the GUI, respond no (we want to use secure https)
-2b - Setting IP address (For LAN)
+2b - Setting IP address (For LAN):
      - Select 2 again to configure the other Interface's IP Address
      - Select 2 to pick the LAN interface
      - We are not using DHCP
@@ -31,8 +32,16 @@
      - Do not revert to HTTP
 </pre>
 
-### Setting Up Workstation (Windows 10)
+### Setting Up Workstation (Windows 10):
 <pre>
 
 
+</pre>
+
+### Notes
+<pre>
+</pre>
+
+### Terms:
+<pre>
 </pre>
