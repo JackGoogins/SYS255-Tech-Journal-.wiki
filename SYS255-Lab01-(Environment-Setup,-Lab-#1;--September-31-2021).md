@@ -43,7 +43,7 @@
           *Check to see name displayed on CMD prompt (type cmd in search bar at bottom of screen)
 1b- Ensure the following network configuration items taken care of following installation:
      - go to IPv4 Properties:
-        - 
+        - right click bottom right corner to open network/internet settings, change adapter options, select ethernet and properties.
     - 
 </pre>
 
