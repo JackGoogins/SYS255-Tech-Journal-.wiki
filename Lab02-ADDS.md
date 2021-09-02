@@ -24,4 +24,5 @@
 
 ### Checking the Network
 <pre>
+Using a command or PowerShell prompt, double check that your hostname by using the command "whoami" and ping google as well to make sure you can reach Google's host. 
 </pre>
