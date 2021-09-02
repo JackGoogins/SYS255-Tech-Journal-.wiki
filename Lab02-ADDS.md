@@ -5,7 +5,6 @@
 </pre>
 
 ### Configurations 
-<pre>
 1- Set admin. password (do product key later)
 2- For host and network connections:
    - Find and run Server Manager on desktop
@@ -20,9 +19,7 @@
         * Computer name:  ad01-yourname
    - After renaming your computer, restart it. Then, check your local server manager to ensure that it worked (should show ethernet address, your 
      computer name, remote management is disabled and both remote desktop and NIC teaming are enabled)  
-</pre>
 
 ### Checking the Network
-<pre>
+
 Using a command or PowerShell prompt, double check that your hostname by using the command "whoami" and ping google as well to make sure you can reach Google's host. 
-</pre>
