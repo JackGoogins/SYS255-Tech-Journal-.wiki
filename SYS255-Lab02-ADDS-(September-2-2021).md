@@ -52,14 +52,13 @@ Using a command or PowerShell prompt, double check that your hostname by using t
  
 ### Creating Domain Users on ad01
 1- create a named domain administrator account as well as a named non-privileged user account by 
-    - On AD01, find the Active Directory Users and Computers option.
-    - Under the Domain's user folder, add a new User.
-    - Name first user you are creating as first.lastname-adm will be a Domain Administrator (privilege) and will have a distinct suffix (ADM) to show 
-      this 
-        - i.e Full Name: John Googins (adm)
-    - Uncheck user must change password at next login
-    - Add this user to the Domain Admins Group (right click user, add to group, under enter object name type Domain Admin)
-    - Repeat these steps for the non privilege user (skip group add and do not put adm anywhere when naming user)
+   - On AD01, find the Active Directory Users and Computers option.
+   - Under the Domain's user folder, add a new User.
+   - Name first user you are creating as first.lastname-adm will be a Domain Administrator (privilege) and will have a distinct suffix (ADM) to show this 
+     - i.e Full Name: John Googins (adm)
+   - Uncheck user must change password at next login
+   - Add this user to the Domain Admins Group (right click user, add to group, under enter object name type Domain Admin)
+   - Repeat these steps for the non privilege user (skip group add and do not put adm anywhere when naming user)
 
 ### Preparing wks01 to Join yourname.local
 
