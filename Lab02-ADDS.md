@@ -20,8 +20,8 @@
         * Computer name:  ad01-yourname
    - After renaming your computer, restart it. Then, check your local server manager to ensure that it worked (should show ethernet address, your 
      computer name, remote management is disabled and both remote desktop and NIC teaming are enabled)  
+</pre>
 
-
-
-
+### Checking the Network
+<pre>
 </pre>
