@@ -44,14 +44,37 @@
 1b- Ensure the following network configuration items taken care of following installation:
      - go to IPv4 Properties:
         - right click bottom right corner to open network/internet settings, change adapter options, select ethernet and properties.
-    - 
+             **May require you to sign in as admin.
+        - type in IP address, subnet mask, default gateway, and choose your preferred DNS server. 
+</pre>
+
+### GUI Configuration (for FW01)
+<pre>
+1- Navigate to fw01's IP LAN IP address (bypass any certificate warning).
+2- Sign into pfsense (password on canvas in passwords tab)
+3- Skip over the wizard and leave the setting checked to override the DNS server on PPP/WAN. Change the following to default:
+     - System Wizard: General Information
+        - Hostname: fw1-yourfirstname
+        - Domain: yourfirstname.local
+        - Primary DNS: 8.8.8.8
+     - System Wizard:  Configure WAN Interface
+        - RFC1918 Networks:  Uncheck "Block private networks from entering via WAN"
+     - System / User Manager:  Set Root Password (not required, but if set, remember it)
 </pre>
 
 ### Notes
 <pre>
     - Always use PowerShell unless told otherwise by instructor
+    - Remember passwords you set or you will have to go back and repeat your installation. 
+    - All passwords needed for labs can be found on the canvas section of passwords (unless created by yourself)
+   
 </pre>
 
 ### Terms/Commanrds:
 <pre>
+    - Option 8 (fw01): works similar to the command "ping" on CMD prompt
+    - Ping: tests reachability of one host to another
+    - ping -n 1: sends ping out with a max of one line/packet
+    - ping -h 3: cuts down ping result to go in a max. of three lines/packets
+    - whoami/hostname: command that tells you your host name and workstation name
 </pre>
