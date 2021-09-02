@@ -38,6 +38,14 @@ Using a command or PowerShell prompt, double check that your hostname by using t
 ### DNS
 1- Adding a DNS Record:
    - Find and invoke DNS Manager from the Server Manager/DNS/AD01 context menu
+   - go to Forward Lookup Zone - yourname.local
+   - Find and expand the forward lookup zone for your new domain
+   - From the DNS Manager, select New Host (A or AAAA name): fw01-john
+   - Add a reference to fw01, go ahead and check "Create associated (PTR) record"
+   - Click ok if warning appears
+
+
+
 
 
 
@@ -54,9 +62,8 @@ Using a command or PowerShell prompt, double check that your hostname by using t
       - (in terms of adding a DNS record) The following commands run from ad01 (ping fw01-john.googins vs IP address) show that we cannot access fw01 by 
          name and only by IP address. We are going to create a DNS record on our server such that anyone using ad01 as a DNS server (including itself) 
          can resolve the domain name fw01.yourname.local to 10.0.5.2.
-
-
-
+  - When your host is added, the capability to resolve a host by its hostname is enabled.  The reverse is not true.  We cannot get a hostname by IP 
+    address until we create a reverse lookup zone.
 
 </pre>
  
