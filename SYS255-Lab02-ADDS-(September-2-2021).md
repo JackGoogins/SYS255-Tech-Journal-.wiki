@@ -36,4 +36,24 @@ Using a command or PowerShell prompt, double check that your hostname by using t
      Active Directory) as opposed to the Local Administrator (credentials stored locally & not in an AD domain).
 
 ### DNS
+
+
+### Notes/Terms
+<pre>
+  - DNS Error: Because the environment was given an a .local top level domain(TLD), an error is indicated during installation. Valid top level domains 
+    are domains like .com, .gov, .edu, .net. But because this is an internal domain, we will leave it as is. 
+  - Installation and promotion process can sometimes be lengthy, working on the tech journal is an efficient way to kill time while you wait.
+  -  Make sure that the Administrator password you provide for ad01's local administrator is a strong password, and that you remember it, otherwise you 
+     will need to change it later or do a reinstallation.  This password will end up being the Domain Administrator's password
+  - DNS: After installation and a lengthy reboot, the ad01 server's network configuration has changed somewhat.  The DNS server now points to 127.0.0.1 
+    (which is the local loopback adapter for ad01), and DNS queries not handled locally are forwarded to fw01 which will in turn forward to its DNS 
+    Server.
+      - (in terms of adding a DNS record) The following commands run from ad01 (ping fw01-john.googins vs IP address) show that we cannot access fw01 by 
+         name and only by IP address. We are going to create a DNS record on our server such that anyone using ad01 as a DNS server (including itself) 
+         can resolve the domain name fw01.yourname.local to 10.0.5.2.
+
+
+
+
+</pre>
  
