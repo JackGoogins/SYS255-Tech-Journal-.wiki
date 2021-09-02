@@ -16,6 +16,11 @@
         * Gateway 10.0.5.2 (Make sure fw01 is running).
         * DNS: 10.0.5.2
         * Discoverable option:(if dialog shown) select Yes for those systems on your LAN.
+        * Time should be set to UTC-5:00 Eastern Time (US & Canada)
+        * Computer name:  ad01-yourname
+   - After renaming your computer, restart it. Then, check your local server manager to ensure that it worked (should show ethernet address, your 
+     computer name, remote management is disabled and both remote desktop and NIC teaming are enabled)  
+
 
 
 
