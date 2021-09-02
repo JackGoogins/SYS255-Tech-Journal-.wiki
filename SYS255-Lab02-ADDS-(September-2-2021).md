@@ -36,6 +36,9 @@ Using a command or PowerShell prompt, double check that your hostname by using t
      Active Directory) as opposed to the Local Administrator (credentials stored locally & not in an AD domain).
 
 ### DNS
+1- Adding a DNS Record:
+   - Find and invoke DNS Manager from the Server Manager/DNS/AD01 context menu
+
 
 
 ### Notes/Terms
