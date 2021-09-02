@@ -32,3 +32,8 @@ Using a command or PowerShell prompt, double check that your hostname by using t
 1- after installation, click link to promote the server.
 2- Create a new forest, name it firstname.local
 3- Click next and enter a DSRM password
+   - Installation will take a few minutes and a reboot.  When you log back in, you will be logging in as the Domain Administrator (with credentials in 
+     Active Directory) as opposed to the Local Administrator (credentials stored locally & not in an AD domain).
+
+### DNS
+ 
