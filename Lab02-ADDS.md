@@ -1,8 +1,6 @@
 ### Find and edit the virtual machine properties for ad01 by adjusting the network adapter:
-<pre>
 1- go to settings on vcenter01 and switch network adaptor #1 to your LAN server (LAN-john.googins)
 2- boot up the VM and launch web console
-</pre>
 
 ### Configurations 
 1- Set admin. password (do product key later)
