@@ -21,3 +21,14 @@
 ### Checking the Network
 
 Using a command or PowerShell prompt, double check that your hostname by using the command "whoami" and ping google as well to make sure you can reach Google's host. 
+
+### Installing the ADDs Role
+1- Open Server Manager
+2- Go to the Manage menu and select Add Roles and Features
+3- Select Active Directory Domain Services --> add features --> Active Directory Domain Services 
+4- Choose the restart destination server option and select yes on the confirmation dialog
+
+### Promotion 
+1- after installation, click link to promote the server.
+2- Create a new forest, name it firstname.local
+3- Click next and enter a DSRM password
