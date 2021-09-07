@@ -18,10 +18,8 @@ linux commands go here...
 ### Adding a Privileged User:
   - Log in as root again using the previous credentials.
   - Once in, type useradd jgoogins. Then create a password
-       ** Alternate option: 
-            - useradd -mk /etc/skel -s /bin/bash -d /home/username username
-            - useradd -mk /etc/skel -s /bin/bash -d /home/ddunston -G wheel ddunston
-            - passwd username
+       ** Alternate option: step 1 (useradd -mk /etc/skel -s /bin/bash -d /home/username username), step 2 (useradd -mk /etc/skel -s /bin/bash -d 
+           /home/ddunston -G wheel ddunston), step 3 (passwd username)
  
   - 
 
