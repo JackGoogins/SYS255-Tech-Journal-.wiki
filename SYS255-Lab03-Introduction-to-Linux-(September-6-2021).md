@@ -11,9 +11,18 @@ linux commands go here...
        - Gateway: 10.0.5.2
        - DNS: 10.0.5.5
        - Search Domain: yourname.local
-       - Hostname: dhcp01-yourname
+       - Hostname: dhcp01-yourname (go to "set system hostname")
+  - Once changes have been made, type systemctl restart network.
+  - After restart, type exit.
 
-### Adding a User:
+### Adding a Privileged User:
+  - Log in as root again using the previous credentials.
+  - Once in, type useradd jgoogins. Then create a password
+       ** Alternate option: useradd -mk /etc/skel -s /bin/bash -d /home/username username
+                            useradd -mk /etc/skel -s /bin/bash -d /home/ddunston -G wheel ddunston
+                            passwd username
+ 
+  - 
 
 
  
