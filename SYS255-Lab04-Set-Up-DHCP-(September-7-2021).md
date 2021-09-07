@@ -23,3 +23,10 @@ subnet 10.0.5.0 subnet mask 255.255.255.0 {
   - When done, press escape and type ":wq" (wq saves and quits file)
 
 
+
+### Notes
+  - Whenever you change or create a service configuration file, you generally need to start or restart the service involved... The systemd control 
+    program systemctl is how you start, stop and status services.  
+
+
+
