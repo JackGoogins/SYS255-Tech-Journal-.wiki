@@ -1,5 +1,4 @@
 ### Terms and New Cmds
-<pre>
 1.) Get-ExecutionPolicy : way to run Powershell scripts without doing so dynamically
     ** May be restricted, use Set-ExecutionPolicy
  
@@ -13,4 +12,19 @@
 4.) -detailed : What options and switches are for when using Get-Help
 
 5.) -Full: Full documentation (get-Help) for a cmdlet. 
-</pre>
+
+6.) Set-ExecutionPolicy unrestricted 
+    ** check yes to all when warning pops up. 
+
+7.) Get-WMI; Left hand side is classes, as Admin use caution because you are able to modify your system at a low level (like changing registry)
+
+8.) Get WMiobject -Class: Telling powershell we are looking for a specific class 
+    ** -Class Win32_service (Different from get-Service because you can get the path)
+    ** Ex.) Win32_service | get-member = path name and process ID avaiable and shown
+    ** Ex.) select : grab the path name, name of service, and process (PathName is essential when looking for compromise)
+
+9.) get-wmioject -list | where { $_.Name -ilike "Win32_*"} : list of name "Win32", asterisks for filtering ones you are looking for (in this case Win32)
+    **  get-wmioject -list | where { $_.Name -ilike "Win32_*"} | sort-object : For alphabetical order 
+           ** Ex.) "Win32_[n_o]*" = sorts classes n through o 
+
+10.) Get-WMiObject -Class Win32_Account : lists all accounts for local and domain system and prints on screen
