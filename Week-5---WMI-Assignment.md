@@ -1,4 +1,5 @@
 ### Terms and New Cmds
+<pre>
 1.) Get-ExecutionPolicy : way to run Powershell scripts without doing so dynamically
     ** May be restricted, use Set-ExecutionPolicy
  
@@ -20,11 +21,18 @@
 
 8.) Get WMiobject -Class: Telling powershell we are looking for a specific class 
     ** -Class Win32_service (Different from get-Service because you can get the path)
-    ** Ex.) Win32_service | get-member = path name and process ID avaiable and shown
-    ** Ex.) select : grab the path name, name of service, and process (PathName is essential when looking for compromise)
+           Ex.) Win32_service | get-member = path name and process ID avaiable and shown
+           Ex.) select : grab the path name, name of service, and process (PathName is essential when looking for compromise)
 
 9.) get-wmioject -list | where { $_.Name -ilike "Win32_*"} : list of name "Win32", asterisks for filtering ones you are looking for (in this case Win32)
     **  get-wmioject -list | where { $_.Name -ilike "Win32_*"} | sort-object : For alphabetical order 
-           ** Ex.) "Win32_[n_o]*" = sorts classes n through o 
+           Ex.) "Win32_[n_o]*" = sorts classes n through o 
 
-10.) Get-WMiObject -Class Win32_Account : lists all accounts for local and domain system and prints on screen
+10.) Get-WMiObject -Class Win32_Account : lists all accounts for local and domain system and prints on screen. Shows more users than if you used the cmd 
+     prompt. 
+      Ex.) | get-member = you can find SID, full user install date, password required and expires date, etc.   (Run as Admin)
+         ** InstallDate; important to see if user is legit or see if account has been compromised
+         ** SID: shows user string to see if user created an account or elevated an account to Admin
+         ** PasswordRequired: shows if usercreates backdoor, you can see if user marked it as no password required to login later on. 
+         ** PasswordExpires: Ensures all users have proper settings in place if policy states accounts expire at certain time. 
+</pre>
