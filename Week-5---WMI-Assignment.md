@@ -1,4 +1,5 @@
 ### Terms and New Cmds
+Code: Get-WMiObject -list | where { $_.Name -ilike "Win32_NetworkAdapterSetting[IPv4 Address, Default Gateway, DNS Server]*"} | sort-object
 <pre>
 1.) Get-ExecutionPolicy : way to run Powershell scripts without doing so dynamically
     ** May be restricted, use Set-ExecutionPolicy
