@@ -1,4 +1,5 @@
 ### How to install Apache on mail01
+<pre>
 1- Update the local Apache httpd package by typing the command sudo yum update httpd 
 2- Install Apache by typing the command sudo yum install httpd 
 3- type sudo firewall-cmd --permanent --add-service=http 
@@ -6,13 +7,16 @@
 4- type sudo firewall-cmd --permanent --add-service=https
      * This allows port 443 to be enables so Apache can serve content over HTTPS as well
 5- Reload your firewall using the command sudo-firewall --reload
+</pre>
 
 ### Checking the Webserver
+<pre>
 1- Type sudo systemctl start httpd to boot up Apache (CentOS does not do this automatically)
 2- Check that the services are running by typing the command sudo systemctl status httpd
 3- Type hostname -I to see your host's IP Address
      * You can also type curl -4 icanhazip.com to see your public IPv4 from another location from the internet.
 4- Open wks02 and type http://10.0.5.4 (or your IP address)
+</pre>
 
 
 
