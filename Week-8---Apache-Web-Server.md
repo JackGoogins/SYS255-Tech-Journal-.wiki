@@ -9,13 +9,12 @@
 
 
 ### Checking the Webserver
-<pre>
-1- Type sudo systemctl start httpd to boot up Apache (CentOS does not do this automatically)
-2- Check that the services are running by typing the command sudo systemctl status httpd
-3- Type hostname -I to see your host's IP Address
-     * You can also type curl -4 icanhazip.com to see your public IPv4 from another location from the internet.
-4- Open wks02 and type http://10.0.5.4 (or your IP address)
-</pre>
+* Type sudo systemctl start httpd to boot up Apache (CentOS does not do this automatically)
+* Check that the services are running by typing the command sudo systemctl status httpd
+* Type hostname -I to see your host's IP Address
+    * You can also type curl -4 icanhazip.com to see your public IPv4 from another location from the internet.
+* Open wks02 and type http://10.0.5.4 (or your IP address)
+
 
 
 
