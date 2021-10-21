@@ -16,7 +16,10 @@
 * Open wks02 and type http://10.0.5.4 (or your IP address)
 
 ### Setting Up Virtual Hosts
-* 
+* Create an html directory for your domain (10.0.5.4) by typing sudo mkdir /var/www/10.0.5.4/html
+    * -p = creates any necessary parent directories
+* Create an additional directory to store log files for the site by typing sudo mkdir /var/www/10.0.5.4/log
+
 
 
 
