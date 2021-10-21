@@ -15,6 +15,8 @@
     * You can also type curl -4 icanhazip.com to see your public IPv4 from another location from the internet.
 * Open wks02 and type http://10.0.5.4 (or your IP address)
 
+### Setting Up Virtual Hosts
+* 
 
 
 
