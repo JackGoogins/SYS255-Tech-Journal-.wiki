@@ -1,12 +1,12 @@
 ### How to install Apache on mail01
 <pre>
-1- Update the local Apache httpd package by typing the command sudo yum update httpd 
-2- Install Apache by typing the command sudo yum install httpd 
-3- type sudo firewall-cmd --permanent --add-service=http 
-     * This allows port 80 to open so Apache can server HTTP
-4- type sudo firewall-cmd --permanent --add-service=https
-     * This allows port 443 to be enables so Apache can serve content over HTTPS as well
-5- Reload your firewall using the command sudo-firewall --reload
+* Update the local Apache httpd package by typing the command sudo yum update httpd 
+* Install Apache by typing the command sudo yum install httpd 
+* type sudo firewall-cmd --permanent --add-service=http 
+    * This allows port 80 to open so Apache can server HTTP
+* type sudo firewall-cmd --permanent --add-service=https
+    * This allows port 443 to be enables so Apache can serve content over HTTPS as well
+* Reload your firewall using the command sudo-firewall --reload
 </pre>
 
 ### Checking the Webserver
