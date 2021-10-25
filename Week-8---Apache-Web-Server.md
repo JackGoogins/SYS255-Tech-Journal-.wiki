@@ -19,18 +19,8 @@
 * Type cd /var/www/html
 * Type ls
 * Type vi index.html
-* Edit the file so it states the following:
-<html>
-<head>
-<title>My Local webserver</title>
-</head>
-
-<body>
-
-<h1>My Local web server</h1>
-
-</body>
-</html>
+* Edit the file like it says to in the lab.
+*Type wq when you are done
 
 
 
