@@ -20,8 +20,6 @@
 * Type ls
 * Type vi index.html
 * Edit the file so it states the following:
-<pre>
-
 <html>
 <head>
 <title>My Local webserver</title>
@@ -33,7 +31,7 @@
 
 </body>
 </html>
-<
+
 
 
 
