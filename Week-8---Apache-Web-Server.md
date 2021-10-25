@@ -13,12 +13,27 @@
 * Check that the services are running by typing the command sudo systemctl status httpd
 * Type hostname -I to see your host's IP Address
     * You can also type curl -4 icanhazip.com to see your public IPv4 from another location from the internet.
-* Open wks02 and type http://10.0.5.4 (or your IP address)
+* Open wks02 and type http://web01.john.local
 
-### Setting Up Virtual Hosts
-* Create an html directory for your domain (10.0.5.4) by typing sudo mkdir /var/www/10.0.5.4/html
-    * -p = creates any necessary parent directories
-* Create an additional directory to store log files for the site by typing sudo mkdir /var/www/10.0.5.4/log
+### Editing the Web file
+* Type cd /var/www/html
+* Type ls
+* Type vi index.html
+* Edit the file so it states the following:
+<pre>
+
+<html>
+<head>
+<title>My Local webserver</title>
+</head>
+
+<body>
+
+<h1>My Local web server</h1>
+
+</body>
+</html>
+<
 
 
 
