@@ -11,7 +11,7 @@
 | http://10.0.5.4/ (or “-”) | URL of the referer
 | Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/95.0.4638.54 Safari/537.36 | Detailed information about the browser of the user that made the request.
 
-### Successful Log
+### Unsuccessful Log
 
 | Field Value | Field Name |
 | ----------- | ---------- | 
