@@ -3,11 +3,8 @@
 | Field Value | Field Name |
 | ----------- | ---------- | 
 | 10.0.5.50   | Client’s IP Address|
-
-
-Hyphen, indicates the requested information is not available (will not show unless identity request is on)
-[25/Oct/2021 : 12:27:02 -0400]
-The time that the request was received. The format is: [day/month/year:hour:minute:second zone]
+| -           |  Hyphen, indicates the requested information is not available (will not show unless identity request is on) |
+| [25/Oct/2021 : 12:27:02 -0400] |Yhe time that the request was received. The format is: [day/month/year:hour:minute:second zone] |
 “GET /HTTP/1.1
 Actual request 
 200
