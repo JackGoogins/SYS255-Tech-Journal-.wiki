@@ -9,11 +9,8 @@
 | 200 | Response code or  status code, reveals whether the request resulted in a successful response (codes beginning in 2)
 | 110 | indicates the size of the object (in bytes)
 | http://10.0.5.4/ (or “-”) | URL of the referer
-| Mozilla/5.0 (Windows NT 10.0; Win64; x64) | Detailed information about the browser of the user that made the request.
-  AppleWebKit/537.36 (KHTML, like Gecko)
-  Chrome/95.0.4638.54 
-  Safari/537.36
-
+| Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/95.0.4638.54 Safari/537.36 | Detailed information about the browser of the user that made the request.
+  
 
 
 
